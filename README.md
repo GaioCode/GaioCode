@@ -24,5 +24,5 @@ A planned Unity wildfire simulation. It has not progressed beyond planning; the 
 
 ## Connect
 
-Email : [shaunleeys@outlook.com](shaunleeys@outlook.com)
+Email : [shaunleeys@outlook.com](shaunleeys@outlook.com)\
 LinkedIn : [https://www.linkedin.com/in/slys/](https://www.linkedin.com/in/slys/)
